@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "url": "https://github.com/L-WalkerG/walkers-count-releases/releases/download/android-v1.0.8/W-Store-1.0.8.apk",
-  "notes": "Planşetdən yeni sayım (+), əl ilə göndər düyməsi, axtarışda × və Enter klaviaturanı bağlayır, zona adları tam görünür, məhsullar taskbarın altında qalmır, yeni açılış ekranı"
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "url": "https://github.com/L-WalkerG/walkers-count-releases/releases/download/android-v1.0.9/W-Store-1.0.9.apk",
+  "notes": "Telefonda başlıq və zona düymələri düzgün görünür"
 }
